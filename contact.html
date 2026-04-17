@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Exporio | Start a Trade Inquiry</title>
+  <meta
+    name="description"
+    content="Contact Exporio for coconut export inquiries, partnership discussions, and future product sourcing opportunities."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-bg">
+    <div class="gradient-orb orb-1"></div>
+    <div class="gradient-orb orb-2"></div>
+    <div class="gradient-orb orb-3"></div>
+    <div class="silk-pattern"></div>
+    <div class="map-grid"></div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">◈</span>
+      <span>
+        <strong>Exporio</strong>
+        <small>Indian Ocean Trade House</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="exports.html">Export Network</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero reveal">
+      <p class="eyebrow">Connect with Exporio</p>
+      <h1>
+        Start your next
+        <span>coconut trade inquiry</span>
+        with confidence.
+      </h1>
+      <p>
+        Reach out for bulk orders, distributor partnerships, product discussions,
+        private-label opportunities, or future category expansion inquiries.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="contact-grid">
+        <article class="contact-card reveal">
+          <div class="icon-wrap">✉</div>
+          <h3>Email</h3>
+          <p>sales@exporio.com</p>
+          <p>Use email for product requirements, buyer introductions, and quotations.</p>
+        </article>
+
+        <article class="contact-card reveal">
+          <div class="icon-wrap">☎</div>
+          <h3>Trade Desk</h3>
+          <p>+91 90000 00000</p>
+          <p>Discuss product availability, export planning, and partnership scope.</p>
+        </article>
+
+        <article class="contact-card reveal">
+          <div class="icon-wrap">⌘</div>
+          <h3>Business Scope</h3>
+          <p>Coconut exports today, broader product lines tomorrow.</p>
+          <p>Exporio is intentionally built to grow with your sourcing demand.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="form-panel reveal">
+        <p class="eyebrow">Inquiry Form</p>
+        <h2>Send a business request</h2>
+        <p class="hero-text">
+          This form is ready for future backend integration and currently provides
+          a polished front-end inquiry experience.
+        </p>
+
+        <form data-inquiry-form>
+          <div class="field-group">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+
+          <div class="field-group">
+            <label for="company">Company Name</label>
+            <input id="company" name="company" type="text" placeholder="Your company" />
+          </div>
+
+          <div class="field-group">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" placeholder="name@company.com" required />
+          </div>
+
+          <div class="field-group">
+            <label for="product">Product Interest</label>
+            <select id="product" name="product">
+              <option>Coconut Products</option>
+              <option>Custom Coconut Derivatives</option>
+              <option>Future Product Inquiry</option>
+              <option>Private Label Opportunity</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="message">Inquiry Details</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              placeholder="Tell us about quantity, destination market, packaging needs, or partnership goals."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Submit Inquiry</button>
+            <a class="btn btn-secondary" href="products.html">View Products</a>
+          </div>
+
+          <p class="hero-text reveal" data-form-status></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>Exporio</strong>
+      <p>Premium import-export solutions with coconut at the center.</p>
+    </div>
+    <div class="footer-links">
+      <a href="about.html">About</a>
+      <a href="products.html">Products</a>
+      <a href="exports.html">Export Network</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
